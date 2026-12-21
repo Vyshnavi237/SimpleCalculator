@@ -14,4 +14,4 @@ It performs basic arithmetic operations: addition, subtraction, multiplication, 
    ```bash
    javac SimpleCalculator.java
 java SimpleCalculator
-Author: Vyshnavi varma
+Author: Sangani Vyshnavi
